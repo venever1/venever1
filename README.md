@@ -2,18 +2,19 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:172554,100:2563EB&height=240&section=header&text=ROVEN%20ANGGER&fontSize=58&fontColor=FFFFFF&fontAlignY=38&font=Orbitron&desc=SOFTWARE%20ENGINEER&descAlignY=58&descSize=19&animation=fadeIn" width="100%" />
 
-</div>
 
-<h1 align="center">Hey, I'm Roven Angger 👋</h1>
+<div align="center">
 
 ### Software Engineer | Building Digital Experiences
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&width=600&lines=Building+Modern+Web+Applications;JavaScript+%7C+React+%7C+Node.js;Turning+Ideas+Into+Reality;Always+Learning+and+Building)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+Modern+Web+Applications;JavaScript+%7C+React+%7C+Node.js;Turning+Ideas+Into+Reality;Always+Learning+and+Building)](https://git.io/typing-svg)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://rovenangger.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-venever1-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/venever1)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rovenangger)
 [![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rovenadalhaq@gmail.com)
+
+</div>
 
 ---
 
