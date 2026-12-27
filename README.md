@@ -17,7 +17,7 @@
 [![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rovenadalhaq@gmail.com)
 
 ---
-
+</div>
 ## 👨‍💻 About Me
 
 I'm **Roven Angger**, a Software Engineer passionate about building modern digital experiences and solving real-world problems through technology.
