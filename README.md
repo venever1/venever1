@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:172554,100:2563EB&height=240&section=header&text=ROVEN%20ANGGER&fontSize=58&fontColor=FFFFFF&fontAlignY=38&font=Orbitron&desc=SOFTWARE%20ENGINEER&descAlignY=58&descSize=19&animation=fadeIn" width="100%" />
 
-</div align="center">
+<div align="center">
 
 # Hey, I'm Roven Angger 👋
 
