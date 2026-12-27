@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:172554,100:2563EB&height=240&section=header&text=ROVEN%20ANGGER&fontSize=58&fontColor=FFFFFF&fontAlignY=38&font=Orbitron&desc=SOFTWARE%20ENGINEER&descAlignY=58&descSize=19&animation=fadeIn" width="100%" />
 
-</div>
+</div align="center">
 
 # Hey, I'm Roven Angger 👋
 
@@ -13,6 +13,8 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://rovenangger.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-venever1-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/venever1)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rovenangger)
+[![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rovenadalhaq@gmail.com)
 
 ---
 
