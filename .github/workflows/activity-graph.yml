@@ -1,5 +1,5 @@
 
-name: Generate Activity Graph
+name: Activity Graph
 
 on:
   schedule:
@@ -10,11 +10,12 @@ permissions:
   contents: write
 
 jobs:
-  generate:
+  activity-graph:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Generate Activity Graph
-        uses: activity-graph/github-activity-graph@main
-        with:
-          github_user_name: venever1
+        uses: alexcerezo/activity-graph@v1
