@@ -1,11 +1,10 @@
- <div align="center">
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:172554,100:2563EB&height=240&section=header&text=ROVEN%20ANGGER&fontSize=58&fontColor=FFFFFF&fontAlignY=38&font=Orbitron&desc=SOFTWARE%20ENGINEER&descAlignY=58&descSize=19&animation=fadeIn" width="100%" />
 
-
-<div align="center">
 <h1>Hey, I'm Roven Angger 👋</h1>
- 
+
 ### Software Engineer | Building Digital Experiences
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+Modern+Web+Applications;JavaScript+%7C+React+%7C+Node.js;Turning+Ideas+Into+Reality;Always+Learning+and+Building)](https://git.io/typing-svg)
@@ -118,9 +117,9 @@ I'm always open to learning, collaboration, and building meaningful projects.
 
 ---
 
-**"Building today. Innovating tomorrow."** 🚀
-
 <div align="center">
+
+**"Building today. Innovating tomorrow."** 🚀
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:172554,100:2563EB&height=120&section=footer" width="100%" />
 
