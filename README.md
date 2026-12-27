@@ -1,193 +1,104 @@
-&#x20;\<div align="center">
 
-\<!-- HERO BANNER -->
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0F172A&height=220&section=header&text=ROVEN%20ANGGER&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER&descAlignY=58&descSize=18&animation=fadeIn)
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0F172A&height=220&section=header&text=ROVEN%20ANGGER&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER&descAlignY=58&descSize=18&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:1D4ED8,100:0F172A\&height=220\&section=header\&text=ROVEN%20ANGGER\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=SOFTWARE%20ENGINEER\&descAlignY=58\&descSize=18\&animation=fadeIn)" width="100%" />
+<h1 align="center">Hey, I'm Roven Angger 👋</h1>
 
-\<br/>
+<h3 align="center">Software Engineer | Building Digital Experiences</h3>
 
+<p align="center">
+  <a href="https://rovenangger.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://github.com/venever1">
+    <img src="https://img.shields.io/badge/GitHub-venever1-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
-
-\<br/>
-
-\
-
-
-\</div>
-
----
-
-## `$ whoami`
-
-```javascript
-const roven = {
-    name: "Roven Angger",
-    username: "venever1",
-    role: "Software Engineer",
-    focus: ["Web Development", "Software Engineering"],
-    technologies: {
-        languages: ["JavaScript", "TypeScript", "Python", "Go"],
-        frontend: ["React", "HTML", "CSS"],
-        backend: ["Node.js", "Express"],
-        tools: ["Git", "GitHub", "VS Code"]
-    },
-    portfolio: "https://rovenangger.vercel.app",
-    mindset: "Always learning. Always building."
-};
-```
-
-I'm a Software Engineer passionate about building modern digital experiences and solving real-world problems through technology.
-
-I enjoy exploring different technologies, developing practical applications, and continuously improving my engineering skills.
-
-- Building modern and responsive web applications.
-- Exploring full-stack development.
-- Learning new technologies and engineering practices.
-- Turning ideas into functional digital products.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Software+Engineer;Building+Modern+Web+Applications;JavaScript+%7C+React+%7C+Node.js;Always+Learning+and+Building" />
+</p>
 
 ---
 
-## `$ tech-stack`
+## 👨‍💻 About Me
 
-\<div align="center">
+I'm **Roven Angger**, a Software Engineer passionate about building modern digital experiences and solving real-world problems through technology.
 
-### Languages
-
-
-
-### Frontend Development
-
-
-
-### Backend & Tools
-
-
-
-\</div>
+- 💻 Interested in Software Engineering and Web Development.
+- 🚀 Building modern and responsive applications.
+- 🌱 Continuously learning new technologies.
+- ⚡ Exploring frontend and backend development.
+- 🎯 Focused on writing clean and maintainable code.
 
 ---
 
-## `$ featured-projects`
+## 🛠️ Tech Stack
 
-A selection of projects from my development journey.
+**Languages**
 
-\<table> \<tr> \<td width="50%">
+![My Skills](https://skillicons.dev/icons?i=js,ts,python,go,java,cpp)
 
-### 🚗 BrandMobil
+**Frontend**
 
-Vehicle brand-related project.
+![Frontend](https://skillicons.dev/icons?i=html,css,react)
 
-**Technology:** Java
+**Backend & Tools**
 
-[View Repository →](https://github.com/venever1/BrandMobil)
-
-\</td> \<td width="50%">
-
-### 📊 Analyzer Data
-
-Data analysis project exploring data processing.
-
-**Technology:** Python
-
-[View Repository →](https://github.com/venever1/analyzer-data)
-
-\</td> \</tr> \<tr> \<td width="50%">
-
-### ⚡ Observastack
-
-A project exploring observability and software infrastructure.
-
-**Technology:** Go
-
-[View Repository →](https://github.com/venever1/Observastack)
-
-\</td>
-\<td width="50%">
-
-### 🌐 Vien Fazz Abadi
-
-Web-oriented project.
-
-**Technology:** TypeScript
-
-[View Repository →](https://github.com/venever1/vien-fazz-abadi)
-
-\</td> \</tr> \<tr> \<td width="50%">
-
-### 🧪 MiniProject
-
-A JavaScript development project.
-
-**Technology:** JavaScript
-
-[View Repository →](https://github.com/venever1/MiniProject)
-
-\</td>
-\<td width="50%">
-
-### 👁️ FaceTracker
-
-Computer vision-related project.
-
-**Technology:** C++
-
-[View Repository →](https://github.com/venever1/Facetracker)
-
-\</td>
-\</tr>
-\</table>
+![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb,git,github,vscode)
 
 ---
 
-## `$ github-analytics`
+## 🚀 Featured Projects
 
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=venever1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=venever1\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=58A6FF\&icon_color=58A6FF\&text_color=C9D1D9)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=venever1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=venever1\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=58A6FF\&text_color=C9D1D9)" />
-
-\<br/>
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=venever1&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF](https://streak-stats.demolab.com?user=venever1\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=58A6FF\&fire=58A6FF\&currStreakLabel=58A6FF)" />
-
-\</div>
+| Project | Description | Technology |
+|---|---|---|
+| [BrandMobil](https://github.com/venever1/BrandMobil) | Vehicle brand project | Java |
+| [Analyzer Data](https://github.com/venever1/analyzer-data) | Data analysis project | Python |
+| [Observastack](https://github.com/venever1/Observastack) | Observability-related project | Go |
+| [Vien Fazz Abadi](https://github.com/venever1/vien-fazz-abadi) | Web-oriented project | TypeScript |
+| [MiniProject](https://github.com/venever1/MiniProject) | JavaScript project | JavaScript |
+| [FaceTracker](https://github.com/venever1/Facetracker) | Computer vision project | C++ |
 
 ---
 
-## `$ contribution-activity`
+## 📊 GitHub Analytics
 
-\<div align="center">
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=venever1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=venever1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" />
+</p>
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=venever1&bg_color=0D1117&color=58A6FF&line=3B82F6&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=venever1\&bg_color=0D1117\&color=58A6FF\&line=3B82F6\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
-
-\</div>
-
----
-
-## `$ contribution-snake`
-
-\<div align="center">
-
-\<img src="[https://raw.githubusercontent.com/venever1/venever1/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/venever1/venever1/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub Contribution Snake" />
-
-\</div>
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=venever1&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF" />
+</p>
 
 ---
 
-## `$ connect`
+## 📈 Contribution Activity
 
-\<div align="center">
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=venever1&bg_color=0D1117&color=58A6FF&line=3B82F6&point=FFFFFF&area=true&hide_border=true)
 
-Let's connect, collaborate, and build something meaningful.
+---
 
-\
+## 🐍 Contribution Snake
 
+![Contribution Snake](https://raw.githubusercontent.com/venever1/venever1/output/github-contribution-grid-snake-dark.svg)
 
-\<br/>
+---
 
-**"Building today. Innovating tomorrow."**
+## 🤝 Let's Connect
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0F172A&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:1D4ED8,100:0F172A\&height=120\&section=footer)" width="100%" />
+I'm always open to learning, collaboration, and building meaningful projects.
 
-\</div>
+<p align="center">
+  <a href="https://rovenangger.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://github.com/venever1">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<h3 align="center">"Building today. Innovating tomorrow." 🚀</h3>
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0F172A&height=120&section=footer)
