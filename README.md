@@ -1,11 +1,10 @@
-
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:172554,100:2563EB&height=240&section=header&text=ROVEN%20ANGGER&fontSize=58&fontColor=FFFFFF&fontAlignY=38&font=Orbitron&desc=SOFTWARE%20ENGINEER&descAlignY=58&descSize=19&animation=fadeIn" width="100%" />
 
-<div align="center">
+</div>
 
-# Hey, I'm Roven Angger 👋
+<h1 align="center">Hey, I'm Roven Angger 👋</h1>
 
 ### Software Engineer | Building Digital Experiences
 
@@ -17,7 +16,7 @@
 [![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rovenadalhaq@gmail.com)
 
 ---
-</div>
+
 ## 👨‍💻 About Me
 
 I'm **Roven Angger**, a Software Engineer passionate about building modern digital experiences and solving real-world problems through technology.
