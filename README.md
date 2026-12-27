@@ -83,16 +83,6 @@ A selection of projects from my development journey.
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=venever1&bg_color=0D1117&color=58A6FF&line=3B82F6&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Roven's GitHub Activity Graph" />
-
-</div>
-
----
-
 ## 🐍 Contribution Snake
 
 <div align="center">
