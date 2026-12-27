@@ -83,6 +83,17 @@ A selection of projects from my development journey.
 
 ---
 
+## 📈 Contribution Activity
+
+<div align="center">
+
+<!-- BEGIN ACTIVITY-GRAPH -->
+<!-- END ACTIVITY-GRAPH -->
+
+</div>
+
+---
+
 ## 🐍 Contribution Snake
 
 <div align="center">
